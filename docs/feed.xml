@@ -10,6 +10,14 @@
     <itunes:image href="https://shahriar-dadgar.github.io/morning-brief-podcast/cover.jpg"/>
     <image><url>https://shahriar-dadgar.github.io/morning-brief-podcast/cover.jpg</url><title>Morning Brief</title><link>https://shahriar-dadgar.github.io/morning-brief-podcast/</link></image>
     <item>
+      <title>Morning Brief: Thursday, December 3</title>
+      <description>Good morning, Shahriar. Today is Thursday, December 3. This is your morning brief. Weather today is 7 degrees Celsius, light rain. The high will be 8 and the low 5 degrees Celsius. Chance of precipitation is 93 percent. You have one appointment in the next 24 hours: 11:00 AM, Training - Planning Unit. Now, the top 5 stories in AI today. First, from Ars Technica: Google reveals Gemini 4 Live and G</description>
+      <pubDate>Thu, 03 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">morning-brief-2026-12-03</guid>
+      <enclosure url="https://shahriar-dadgar.github.io/morning-brief-podcast/episodes/2026-12-03.mp3" length="1092096" type="audio/mpeg"/>
+      <itunes:duration>182</itunes:duration>
+    </item>
+    <item>
       <title>Morning Brief: Wednesday, December 2</title>
       <description>Good morning, Shahriar. Today is Wednesday, December 2. This is your morning brief. Weather today is 8 degrees Celsius, light rain. The high will be 11 and the low 7 degrees Celsius. Chance of precipitation is 98 percent. You have 4 appointments in the next 24 hours: 10:00 AM, Meeting with Mr. Fallah; 10:00 AM, Bank - Financing; 12:00 PM, Process Friction Reduction Working Group; 3:00 PM, Design.</description>
       <pubDate>Wed, 02 Dec 2026 05:00:00 +0000</pubDate>
@@ -112,14 +120,6 @@
       <guid isPermaLink="false">morning-brief-2026-11-20</guid>
       <enclosure url="https://shahriar-dadgar.github.io/morning-brief-podcast/episodes/2026-11-20.mp3" length="1335744" type="audio/mpeg"/>
       <itunes:duration>222</itunes:duration>
-    </item>
-    <item>
-      <title>Morning Brief: Wednesday, November 18</title>
-      <description>Good morning, Shahriar. Today is Wednesday, November 18. This is your morning brief. Weather today is 5 degrees Celsius, clear skies. The high will be 14 and the low 5 degrees Celsius. Chance of precipitation is 5 percent. You have 7 appointments in the next 24 hours: 11:00 AM, Meeting with CEO Ofogh Kourosh; 1:00 PM, PR-doogh -(development region); 1:30 PM, PR-doogh -(west region); 3:00 PM, PR-d</description>
-      <pubDate>Wed, 18 Nov 2026 05:00:00 +0000</pubDate>
-      <guid isPermaLink="false">morning-brief-2026-11-18</guid>
-      <enclosure url="https://shahriar-dadgar.github.io/morning-brief-podcast/episodes/2026-11-18.mp3" length="722304" type="audio/mpeg"/>
-      <itunes:duration>120</itunes:duration>
     </item>
   </channel>
 </rss>
