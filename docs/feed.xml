@@ -10,6 +10,14 @@
     <itunes:image href="https://shahriar-dadgar.github.io/morning-brief-podcast/cover.jpg"/>
     <image><url>https://shahriar-dadgar.github.io/morning-brief-podcast/cover.jpg</url><title>Morning Brief</title><link>https://shahriar-dadgar.github.io/morning-brief-podcast/</link></image>
     <item>
+      <title>Morning Brief: Sunday, December 27</title>
+      <description>Good morning, Shahriar. Today is Sunday, December 27. This is your morning brief. Weather today is -2 degrees Celsius, mainly clear. The high will be 4 and the low -2 degrees Celsius. Chance of precipitation is 0 percent. You have 6 appointments in the next 24 hours: 11:30 AM, PR-doogh -(development region); 12:00 PM, PR-doogh -(west region); 12:30 PM, PR-doogh -(north-east region); 1:00 PM, PR-d</description>
+      <pubDate>Sun, 27 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">morning-brief-2026-12-27</guid>
+      <enclosure url="https://shahriar-dadgar.github.io/morning-brief-podcast/episodes/2026-12-27.mp3" length="950400" type="audio/mpeg"/>
+      <itunes:duration>158</itunes:duration>
+    </item>
+    <item>
       <title>Morning Brief: Saturday, December 26</title>
       <description>Good morning, Shahriar. Today is Saturday, December 26. This is your morning brief. Weather today is -3 degrees Celsius, clear skies. The high will be 4 and the low -4 degrees Celsius. Chance of precipitation is 0 percent. You have no appointments scheduled in the next 24 hours. Now, the top 2 stories in AI today. First, from TechCrunch: 2026 was the year AI pace-quitting became a thing. AI resea</description>
       <pubDate>Sat, 26 Dec 2026 05:00:00 +0000</pubDate>
@@ -112,14 +120,6 @@
       <guid isPermaLink="false">morning-brief-2026-12-14</guid>
       <enclosure url="https://shahriar-dadgar.github.io/morning-brief-podcast/episodes/2026-12-14.mp3" length="1142640" type="audio/mpeg"/>
       <itunes:duration>190</itunes:duration>
-    </item>
-    <item>
-      <title>Morning Brief: Sunday, December 13</title>
-      <description>Good morning, Shahriar. Today is Sunday, December 13. This is your morning brief. Weather today is 3 degrees Celsius, clear skies. The high will be 7 and the low 1 degrees Celsius. Chance of precipitation is 0 percent. You have no appointments scheduled in the next 24 hours. Now, the top 5 stories in AI today. First, from WIRED: WhatsApp Launches On-Device AI Scam Alert Tool. WhatsApp is launchin</description>
-      <pubDate>Sun, 13 Dec 2026 05:00:00 +0000</pubDate>
-      <guid isPermaLink="false">morning-brief-2026-12-13</guid>
-      <enclosure url="https://shahriar-dadgar.github.io/morning-brief-podcast/episodes/2026-12-13.mp3" length="1131984" type="audio/mpeg"/>
-      <itunes:duration>188</itunes:duration>
     </item>
   </channel>
 </rss>
