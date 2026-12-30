@@ -10,6 +10,14 @@
     <itunes:image href="https://shahriar-dadgar.github.io/morning-brief-podcast/cover.jpg"/>
     <image><url>https://shahriar-dadgar.github.io/morning-brief-podcast/cover.jpg</url><title>Morning Brief</title><link>https://shahriar-dadgar.github.io/morning-brief-podcast/</link></image>
     <item>
+      <title>Morning Brief: Wednesday, December 30</title>
+      <description>Good morning, Shahriar. Today is Wednesday, December 30. This is your morning brief. Weather today is 2 degrees Celsius, light rain. The high will be 8 and the low 2 degrees Celsius. Chance of precipitation is 50 percent. You have no appointments scheduled in the next 24 hours. Now, the top 5 stories in AI today. First, from TechCrunch: Meta has been selling a sunny story about AI, but in private</description>
+      <pubDate>Wed, 30 Dec 2026 05:00:00 +0000</pubDate>
+      <guid isPermaLink="false">morning-brief-2026-12-30</guid>
+      <enclosure url="https://shahriar-dadgar.github.io/morning-brief-podcast/episodes/2026-12-30.mp3" length="700704" type="audio/mpeg"/>
+      <itunes:duration>116</itunes:duration>
+    </item>
+    <item>
       <title>Morning Brief: Tuesday, December 29</title>
       <description>Good morning, Shahriar. Today is Tuesday, December 29. This is your morning brief. Weather today is 0 degrees Celsius, overcast. The high will be 7 and the low 0 degrees Celsius. Chance of precipitation is 38 percent. You have 3 appointments in the next 24 hours: 1:30 PM, Solutions; 2:30 PM, Interview with Mr. Taheri; 4:00 PM, Meeting with Mr. Abshahi. Now, the top 5 stories in AI today. First, f</description>
       <pubDate>Tue, 29 Dec 2026 05:00:00 +0000</pubDate>
@@ -112,14 +120,6 @@
       <guid isPermaLink="false">morning-brief-2026-12-17</guid>
       <enclosure url="https://shahriar-dadgar.github.io/morning-brief-podcast/episodes/2026-12-17.mp3" length="1100448" type="audio/mpeg"/>
       <itunes:duration>183</itunes:duration>
-    </item>
-    <item>
-      <title>Morning Brief: Wednesday, December 16</title>
-      <description>Good morning, Shahriar. Today is Wednesday, December 16. This is your morning brief. Weather today is 1 degrees Celsius, mainly clear. The high will be 9 and the low 1 degrees Celsius. Chance of precipitation is 13 percent. You have 3 appointments in the next 24 hours: 10:00 AM, Meeting with Mr. Fallah; 11:00 AM, Process Friction Reduction Working Group; 1:00 PM, innovation hub. Now, the top 5 st</description>
-      <pubDate>Wed, 16 Dec 2026 05:00:00 +0000</pubDate>
-      <guid isPermaLink="false">morning-brief-2026-12-16</guid>
-      <enclosure url="https://shahriar-dadgar.github.io/morning-brief-podcast/episodes/2026-12-16.mp3" length="1147248" type="audio/mpeg"/>
-      <itunes:duration>191</itunes:duration>
     </item>
   </channel>
 </rss>
